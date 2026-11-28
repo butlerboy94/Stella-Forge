@@ -1,19 +1,152 @@
-# Stella Forge: Open Concept for In-Orbit Vacuum Metal Additive Manufacturing
+<p align="center">
+  <img src="assets/hero-banner.png" alt="Stella Forge: a curved metal shell being printed in orbit, with the Earth's limb behind" width="100%">
+</p>
 
-Version 0.1 Concept White Paper - October 2026
-Status: Concept / Open Source (Apache 2.0)
+<h3 align="center">What if the biggest structures in space were never launched, but grown in orbit from a single wire?</h3>
 
-## Executive Summary
-Stella Forge proposes a practical path toward in-orbit metal additive manufacturing focused on curved (spherical and elliptical) structures. The system utilizes a wire-only feedstock, a resistive-laser hybrid energy source, and a conformal print head that maintains thermal contact with the workpiece for controlled deposition in hard vacuum.
+<p align="center">
+  <a href="LICENSE"><img alt="Licence: Apache 2.0" src="https://img.shields.io/badge/licence-Apache%202.0-blue.svg"></a>
+  <img alt="Status: concept" src="https://img.shields.io/badge/status-concept-orange.svg">
+  <img alt="Technology readiness level 1" src="https://img.shields.io/badge/TRL-1-red.svg">
+  <img alt="Open source" src="https://img.shields.io/badge/open-source-brightgreen.svg">
+  <a href="CONTRIBUTION_GUIDELINES.md"><img alt="Contributions welcome" src="https://img.shields.io/badge/contributions-welcome-purple.svg"></a>
+</p>
 
-## Core Innovations
-- **Thermal Integration:** Novel implementation of a closed-loop thermal system on the print head to recover heat from the cooler zone and transfer it to the pre-heater zone, drastically improving power efficiency in orbit.
-- **Constraint Focus:** System is deliberately limited to spherical and elliptical geometries to manage initial complexity and allow for targeted validation.
-
-## Next Steps (Roadmap)
-1.  **[PRIORITY] Technical: CFD Modeling:** Detailed thermal simulations of a single-bead deposition path under vacuum.
-2.  **[PRIORITY] Validation: Breadboarding:** Design and build a vacuum chamber test rig for basic contact and melt-pool stability.
-3.  **[COMMUNITY] Infrastructure:** Formalize open-source CAD and simulation models on GitHub repository.
+<p align="center">
+  <a href="https://ricktimmis.com/projects/stella-forge"><b>Read the white paper</b></a> ·
+  <a href="#how-it-works">How it works</a> ·
+  <a href="#roadmap">Roadmap</a> ·
+  <a href="#get-involved">Get involved</a>
+</p>
 
 ---
-_All concept CAD, thermal sketches, and process notes are released under the Apache 2.0 licence._
+
+**Stella Forge is an open concept for printing curved metal structures in orbit.** It uses nothing but metal wire, heat and a laser, and it is designed to work in the hard vacuum of space with no shielding gas, powder or flux. The concept is public, the licence is Apache 2.0, and the work is only just beginning. We want you to help build it.
+
+## Why it matters
+
+Everything we put in orbit has to fit inside a rocket fairing and survive the launch. That sets a hard ceiling on the size and mass of what we can build, and it pushes designers to over-engineer structures that spend their working lives in the calm of microgravity.
+
+Fabricating in orbit changes the question. Instead of launching large, empty, heavily reinforced shells, we could launch compact wire and make the structure where it will be used:
+
+- **Pressure vessels, tanks and habitat modules** are mostly curved shells.
+- **Wire is compact.** It can be coiled and stowed, unlike a finished shell.
+- **Larger than a fairing.** In the long term, orbital production of shells and pressure vessels that exceed single-launch fairing limits, and eventually a community-built in-orbit shipyard capability.
+
+Metal printing from wire has already been shown to work on the International Space Station ([Airbus](https://www.airbus.com/en/newsroom/stories/2024-09-behind-the-scenes-of-the-first-metal-part-to-be-3d-printed-aboard-the-iss)). The open questions are thermal management, process stability in pure vacuum, power efficiency and scale. Those are exactly the questions Stella Forge sets out to answer, in the open.
+
+## How it works
+
+Stella Forge deliberately does one thing: it prints **curved shells** (spherical and elliptical forms) from **wire only**.
+
+| Design choice | What it means |
+| --- | --- |
+| **Wire only** | No powder to contain in microgravity, no flux, no shielding gas to carry. |
+| **Resistive heat plus a low-power laser** | Joule heating of the wire does the bulk of the work. A low-power laser controls the melt pool and keeps the liquid bridge between wire and workpiece stable. |
+| **Conformal three-zone head** | A head that wraps or follows the curved surface: a contact **pre-heater**, a **deposition zone** and a contact **cooler**. The head moves pre-heater first, so the cooler trails over the freshly deposited bead. |
+| **Closed-loop heat recovery** | Heat extracted by the cooler is passed back to the pre-heater, by heat pipe, conductive path or small loop, reducing the net power drawn from the solar arrays. |
+| **Curved shapes only** | No sharp corners, simpler tool paths, fewer residual-stress concentrations and continuous contact between head and workpiece. |
+
+<p align="center">
+  <img src="assets/head-schematic.svg" alt="Schematic of the conformal print head on a curved shell: pre-heater, deposition zone with wire feed and laser, and cooler, with a heat-recovery path from the cooler back to the pre-heater" width="900">
+</p>
+
+```mermaid
+flowchart LR
+    %% Order of zones along the direction of travel: 1 leads, 3 trails
+    P["<b>1 Pre-heater</b><br/>contact pads warm the substrate"] --> D["<b>2 Deposition zone</b><br/>resistive heating + low-power laser"]
+    D --> C["<b>3 Cooler</b><br/>contact pads control cooling rate"]
+    C --> S(["Printed curved shell"])
+    W(["Metal wire feed"]) --> D
+    L(["Low-power laser"]) -.-> D
+    C -. "recovered heat: heat pipe,<br/>conductive path or small loop" .-> P
+```
+
+The head travels with the **pre-heater leading**: zone 1 goes first, zone 2 deposits, and zone 3 trails behind over the freshly deposited bead, drawing heat out of it and returning that heat to the pre-heater.
+
+The thermally closed loop is the central idea. Whether it delivers the power saving we expect is the first thing the models and the breadboard have to show. **No performance figures have been measured yet**, and none are claimed.
+
+## Roadmap
+
+Stella Forge is at **TRL 1** (basic principles). The near-term programme takes it through TRL 1 to 4 in the open.
+
+| Step | Stage | Status |
+| --- | --- | --- |
+| 1 | **Open concept and white paper** (v0.1, October 2026) | ✅ Published |
+| 2 | **Vacuum-chamber laser-weld tests**, run without shielding gas | 🔜 Planned |
+| 3 | **Single-bead thermal models** of deposition on a curved substrate | 🔜 Planned |
+| 4 | **Contact-head breadboard** in a vacuum chamber, covering contact and heat-recovery path | 🔜 Planned |
+| 5 | **Small curved demonstrator prints**, centimetre to decimetre scale | 🔜 Planned |
+
+Further out, the white paper describes a robotic free-flying or station-mounted printer producing modular curved structural elements, integration with existing in-orbit servicing vehicles, and orbital production of larger shells and pressure vessels. The concept is deliberately modular, so software, control algorithms, head mechanics and process data can advance independently.
+
+Known risks that the programme exists to test include contact reliability and cold-welding in vacuum, metal vapour and spatter, heat rejection at larger scales, and material qualification for structural use.
+
+## Get involved
+
+Stella Forge is an open seed, not a finished process. There is room for many kinds of help.
+
+| If you are... | You could... |
+| --- | --- |
+| **An academic or student** | Take on thermal modelling, welding or additive-process questions, offer vacuum-chamber access, or turn a piece of the problem into a project. |
+| **In industry** | Share metal additive, wire feedstock, vacuum or thermal-hardware expertise, or lend hardware and test time. |
+| **An engineer, maker or contributor** | Refine the simulations, improve the documentation, or review the literature. |
+| **Part of a space or simulation community** | Follow progress, give feedback and help spread the word. |
+
+Please start with the **[contribution guidelines](CONTRIBUTION_GUIDELINES.md)**. If you have a larger idea, open a proposal.
+
+**Good places to begin**
+
+- The [issue plan](ISSUE_PLAN.md) breaks the thermal modelling and project infrastructure into pieces that are suitable for community contribution (steady-state and transient FEA models, heat-loop validation, an open data schema, and repository set-up).
+- The [simulation configuration and scripts](artifacts.sim/) hold the first steady-state setup.
+- The [partnering documents](docs/partnering/) summarise the concept, how it differs by design from earlier work, and the collaboration modes, with [sources](docs/partnering/SOURCES.md).
+
+## Repository guide
+
+| Path | What is in it |
+| --- | --- |
+| [`VISION.md`](VISION.md) | The long-term vision and mission |
+| [`CONTRIBUTION_GUIDELINES.md`](CONTRIBUTION_GUIDELINES.md) | How to contribute |
+| [`ISSUE_PLAN.md`](ISSUE_PLAN.md) | Candidate modelling and infrastructure issues |
+| [`artifacts.sim/`](artifacts.sim/) | Simulation configuration and results script |
+| [`docs/partnering/`](docs/partnering/) | Concept summary, technical differentiation, open source and collaboration, sources |
+| [`LICENSE`](LICENSE) | Apache License 2.0 |
+
+## The white paper
+
+The full v0.1 concept white paper, *Stella Forge: An Open Concept for Vacuum Metal Additive Manufacturing in Orbit*, is published at **[ricktimmis.com/projects/stella-forge](https://ricktimmis.com/projects/stella-forge)**.
+
+## Meet the team
+
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="assets/rick-avatar-round.png" alt="Rick Timmis" width="120" height="120"><br>
+      <b>Rick Timmis</b><br>
+      <sub>Founder and design authority</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="assets/stella-avatar-round.png" alt="Stella Farnham" width="120" height="120"><br>
+      <b>Stella Farnham</b><br>
+      <sub>Project Lead</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      Rick founded Stella Forge and is its design authority. He is a director of Timmisun Limited and the author of the Stella Forge white paper (October 2026). Based in Devon, he has spent a long time in Linux and open source: he is a founding member and former CEO of the UK Open Source Consortium, and sits on the Kubuntu Council. See <a href="https://ricktimmis.com">ricktimmis.com</a>.
+    </td>
+    <td valign="top">
+      Stella leads Stella Forge day to day. She coordinates the roadmap, the partnering and funding work, and keeps the open repository and its issues moving, working hand in hand with Rick. If you would like to collaborate, she is a good person to know.
+    </td>
+  </tr>
+</table>
+
+## Licence
+
+All concept CAD, thermal sketches, process notes and simulation code are released under the [Apache License 2.0](LICENSE). Anything you contribute is licensed on the same terms unless you state otherwise.
+
+## Credits
+
+Stella Forge is created by [Rick Timmis](https://ricktimmis.com) of Timmisun Limited, with thanks to everyone who reads, questions and improves it.
+
+<p align="center"><i>An open seed for the orbital age.</i></p>

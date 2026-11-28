@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="t d"><title id="t">Stella Forge conformal three-zone print head</title><desc id="d">Schematic of a conformal print head on a curved shell: contact pre-heater, deposition zone with wire feed and low-power laser, and contact cooler, with a heat-recovery path from the cooler back to the pre-heater.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05070f"/><stop offset="1" stop-color="#0d1426"/></linearGradient>
+<linearGradient id="shell" gradientUnits="userSpaceOnUse" x1="0" y1="345" x2="0" y2="640"><stop offset="0" stop-color="#7d8898"/><stop offset=".3" stop-color="#3a4352"/><stop offset="1" stop-color="#141a27"/></linearGradient>
+<linearGradient id="bead" gradientUnits="userSpaceOnUse" x1="560" y1="0" x2="1060" y2="0"><stop offset="0" stop-color="#ffd27a"/><stop offset=".3" stop-color="#ff8a1f"/><stop offset="1" stop-color="#8b94a3"/></linearGradient>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<marker id="ar" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="12" refY="8" orient="auto"><path d="M0,1 L14,8 L0,15 Z" fill="#ffb347"/></marker>
+<marker id="arw" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" refX="12" refY="8" orient="auto"><path d="M0,1 L14,8 L0,15 Z" fill="#cfd6e2"/></marker>
+</defs><rect width="1200" height="640" fill="url(#bg)"/>
+<circle cx="493" cy="163" r="0.8" fill="#fff" opacity="0.65"/>
+<circle cx="990" cy="87" r="0.8" fill="#fff" opacity="0.29"/>
+<circle cx="832" cy="289" r="1" fill="#fff" opacity="0.69"/>
+<circle cx="130" cy="121" r="1.3" fill="#fff" opacity="0.55"/>
+<circle cx="576" cy="96" r="0.8" fill="#fff" opacity="0.39"/>
+<circle cx="62" cy="141" r="1" fill="#fff" opacity="0.36"/>
+<circle cx="644" cy="156" r="1.3" fill="#fff" opacity="0.73"/>
+<circle cx="772" cy="52" r="1.3" fill="#fff" opacity="0.44"/>
+<circle cx="804" cy="267" r="0.8" fill="#fff" opacity="0.35"/>
+<circle cx="979" cy="151" r="0.8" fill="#fff" opacity="0.77"/>
+<circle cx="1131" cy="161" r="0.8" fill="#fff" opacity="0.75"/>
+<circle cx="1182" cy="167" r="1.3" fill="#fff" opacity="0.36"/>
+<circle cx="877" cy="155" r="1" fill="#fff" opacity="0.50"/>
+<circle cx="487" cy="164" r="1" fill="#fff" opacity="0.70"/>
+<circle cx="98" cy="49" r="0.8" fill="#fff" opacity="0.50"/>
+<circle cx="584" cy="273" r="1.3" fill="#fff" opacity="0.61"/>
+<circle cx="712" cy="82" r="1.3" fill="#fff" opacity="0.36"/>
+<circle cx="855" cy="111" r="1.3" fill="#fff" opacity="0.60"/>
+<circle cx="575" cy="102" r="1" fill="#fff" opacity="0.49"/>
+<circle cx="666" cy="293" r="0.8" fill="#fff" opacity="0.75"/>
+<circle cx="216" cy="39" r="1.3" fill="#fff" opacity="0.38"/>
+<circle cx="496" cy="70" r="1" fill="#fff" opacity="0.76"/>
+<circle cx="605" cy="243" r="0.8" fill="#fff" opacity="0.27"/>
+<circle cx="179" cy="154" r="1.3" fill="#fff" opacity="0.62"/>
+<circle cx="679" cy="17" r="1" fill="#fff" opacity="0.41"/>
+<circle cx="323" cy="218" r="1.3" fill="#fff" opacity="0.62"/>
+<circle cx="169" cy="158" r="1.3" fill="#fff" opacity="0.36"/>
+<circle cx="919" cy="157" r="0.8" fill="#fff" opacity="0.39"/>
+<circle cx="335" cy="177" r="1.3" fill="#fff" opacity="0.26"/>
+<circle cx="101" cy="240" r="0.8" fill="#fff" opacity="0.45"/>
+<circle cx="752" cy="156" r="1.3" fill="#fff" opacity="0.30"/>
+<circle cx="434" cy="225" r="0.8" fill="#fff" opacity="0.31"/>
+<circle cx="137" cy="36" r="1.3" fill="#fff" opacity="0.34"/>
+<circle cx="316" cy="28" r="1.3" fill="#fff" opacity="0.52"/>
+<circle cx="520" cy="172" r="0.8" fill="#fff" opacity="0.32"/>
+<circle cx="1093" cy="157" r="1" fill="#fff" opacity="0.61"/>
+<circle cx="420" cy="252" r="0.8" fill="#fff" opacity="0.38"/>
+<circle cx="850" cy="259" r="0.8" fill="#fff" opacity="0.37"/>
+<circle cx="918" cy="135" r="1.3" fill="#fff" opacity="0.74"/>
+<circle cx="451" cy="263" r="0.8" fill="#fff" opacity="0.27"/>
+<circle cx="530" cy="137" r="0.8" fill="#fff" opacity="0.54"/>
+<circle cx="484" cy="221" r="1" fill="#fff" opacity="0.33"/>
+<circle cx="115" cy="169" r="1.3" fill="#fff" opacity="0.31"/>
+<circle cx="1176" cy="214" r="1.3" fill="#fff" opacity="0.61"/>
+<circle cx="92" cy="261" r="1" fill="#fff" opacity="0.30"/>
+<circle cx="441" cy="92" r="1" fill="#fff" opacity="0.41"/>
+<circle cx="975" cy="169" r="1" fill="#fff" opacity="0.54"/>
+<circle cx="559" cy="181" r="1" fill="#fff" opacity="0.78"/>
+<circle cx="162" cy="151" r="1.3" fill="#fff" opacity="0.62"/>
+<circle cx="101" cy="210" r="1.3" fill="#fff" opacity="0.32"/>
+<circle cx="561" cy="38" r="0.8" fill="#fff" opacity="0.63"/>
+<circle cx="961" cy="299" r="1" fill="#fff" opacity="0.66"/>
+<circle cx="809" cy="119" r="0.8" fill="#fff" opacity="0.37"/>
+<circle cx="331" cy="14" r="1.3" fill="#fff" opacity="0.73"/>
+<circle cx="247" cy="210" r="1" fill="#fff" opacity="0.73"/>
+<circle cx="1137" cy="35" r="0.8" fill="#fff" opacity="0.34"/>
+<circle cx="687" cy="295" r="1" fill="#fff" opacity="0.75"/>
+<circle cx="910" cy="21" r="0.8" fill="#fff" opacity="0.27"/>
+<circle cx="241" cy="258" r="1.3" fill="#fff" opacity="0.73"/>
+<circle cx="294" cy="29" r="1" fill="#fff" opacity="0.29"/>
+<circle cx="1081" cy="13" r="1" fill="#fff" opacity="0.71"/>
+<circle cx="163" cy="51" r="1.3" fill="#fff" opacity="0.50"/>
+<circle cx="430" cy="167" r="1" fill="#fff" opacity="0.38"/>
+<circle cx="1006" cy="212" r="0.8" fill="#fff" opacity="0.29"/>
+<circle cx="759" cy="270" r="1" fill="#fff" opacity="0.48"/>
+<circle cx="919" cy="42" r="1.3" fill="#fff" opacity="0.73"/>
+<circle cx="411" cy="162" r="1" fill="#fff" opacity="0.48"/>
+<circle cx="1153" cy="93" r="1" fill="#fff" opacity="0.73"/>
+<circle cx="371" cy="84" r="1" fill="#fff" opacity="0.52"/>
+<circle cx="703" cy="140" r="1.3" fill="#fff" opacity="0.79"/>
+<circle cx="19" cy="94" r="0.8" fill="#fff" opacity="0.61"/>
+<circle cx="257" cy="287" r="0.8" fill="#fff" opacity="0.52"/>
+<circle cx="1001" cy="277" r="0.8" fill="#fff" opacity="0.54"/>
+<circle cx="852" cy="158" r="1" fill="#fff" opacity="0.38"/>
+<circle cx="379" cy="8" r="1.3" fill="#fff" opacity="0.28"/>
+<circle cx="651" cy="286" r="1" fill="#fff" opacity="0.68"/>
+<circle cx="1173" cy="164" r="1.3" fill="#fff" opacity="0.68"/>
+<circle cx="915" cy="208" r="0.8" fill="#fff" opacity="0.39"/>
+<circle cx="751" cy="182" r="0.8" fill="#fff" opacity="0.49"/>
+<circle cx="304" cy="98" r="1" fill="#fff" opacity="0.75"/>
+<circle cx="600" cy="1105" r="760" fill="url(#shell)" stroke="#aab4c3" stroke-width="2"/>
+<path d="M546.8,345.9 A761,761 0 0 1 910.3,410.1" stroke="#ff8a1f" stroke-width="14" fill="none" opacity=".5" filter="url(#glow)"/>
+<path d="M546.8,345.9 A761,761 0 0 1 910.3,410.1" stroke="url(#bead)" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M400.4,369.6 A762,762 0 0 1 527.7,346.4 L523.2,298.7 A810,810 0 0 0 387.9,323.3 Z" fill="#f5a623" fill-opacity=".93" stroke="#ffd27a" stroke-width="2"/>
+<path d="M535.3,345.8 A762,762 0 0 1 664.7,345.8 L668.8,297.9 A810,810 0 0 0 531.2,297.9 Z" fill="#ff5a1f" fill-opacity=".93" stroke="#ffb08a" stroke-width="2"/>
+<path d="M672.3,346.4 A762,762 0 0 1 799.6,369.6 L812.1,323.3 A810,810 0 0 0 676.8,298.7 Z" fill="#3b8fe0" fill-opacity=".93" stroke="#9fcdf7" stroke-width="2"/>
+<text x="459" y="340" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0b1020" text-anchor="middle">1</text>
+<text x="600" y="327" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0b1020" text-anchor="middle">2</text>
+<text x="741" y="340" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#0b1020" text-anchor="middle">3</text>
+<path d="M390,128 C450,203 550,243 595,291" stroke="#dfe5ee" stroke-width="4" fill="none" stroke-linecap="round"/>
+<path d="M800,128 L604,291" stroke="#ff7b7b" stroke-width="12" fill="none" opacity=".35" filter="url(#glow)"/>
+<path d="M800,128 L604,291" stroke="#ff3b3b" stroke-width="4" fill="none"/>
+<circle cx="600" cy="295" r="9" fill="#ffd27a" opacity=".9" filter="url(#glow)"/>
+<path d="M745,308 C745,188 455,188 455,305" stroke="#ffb347" stroke-width="4" stroke-dasharray="10 7" fill="none" marker-end="url(#ar)"/>
+<path d="M376,341 L268,381" stroke="#ffffff" stroke-width="5" fill="none" marker-end="url(#arw)"/>
+<text x="259" y="329" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">Direction of travel</text>
+<path d="M850,377 L890,337" stroke="#ff9a3c" stroke-width="1.5"/><circle cx="850" cy="377" r="3.5" fill="#ff9a3c"/>
+<text x="896" y="335" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ff9a3c" text-anchor="start">Freshly deposited bead,</text>
+<text x="896" y="354" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ff9a3c" text-anchor="start">cooling behind the head</text>
+<text x="60" y="42" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#fff" text-anchor="start">Conformal three-zone print head</text>
+<text x="60" y="68" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" fill="#9fb4d0" text-anchor="start">Concept schematic, not to scale. The head moves pre-heater first. Hard vacuum: no shield gas, powder or flux.</text>
+<text x="390" y="115" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#dfe5ee" text-anchor="middle">Metal wire feed</text>
+<text x="800" y="115" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#ff8c8c" text-anchor="middle">Low-power laser</text>
+<text x="60" y="96" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffb347">Dashed path: heat recovery from cooler to pre-heater (heat pipe, conductive path or small loop)</text>
+<path d="M462,347 L262,470" stroke="#f5a623" stroke-width="1.5"/><circle cx="462" cy="347" r="3.5" fill="#f5a623"/>
+<text x="262" y="500" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#f5a623" text-anchor="middle">1  Pre-heater</text>
+<text x="262" y="525" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#d3dae6" text-anchor="middle">Contact pads raise local substrate</text>
+<text x="262" y="546" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#d3dae6" text-anchor="middle">temperature by conduction</text>
+<text x="262" y="567" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#ffd27a" text-anchor="middle">Leading zone: goes first</text>
+<path d="M600,335 L600,470" stroke="#ff8a5c" stroke-width="1.5"/><circle cx="600" cy="335" r="3.5" fill="#ff8a5c"/>
+<text x="600" y="500" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ff8a5c" text-anchor="middle">2  Deposition zone</text>
+<text x="600" y="525" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#d3dae6" text-anchor="middle">Resistive (Joule) heating of the wire plus</text>
+<text x="600" y="546" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#d3dae6" text-anchor="middle">low-power laser: melt-pool control and</text>
+<text x="600" y="567" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#d3dae6" text-anchor="middle">a stable liquid bridge from wire to workpiece</text>
+<path d="M738,347 L938,470" stroke="#5aa7ee" stroke-width="1.5"/><circle cx="738" cy="347" r="3.5" fill="#5aa7ee"/>
+<text x="938" y="500" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#5aa7ee" text-anchor="middle">3  Cooler</text>
+<text x="938" y="525" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#d3dae6" text-anchor="middle">Contact pads extract heat to control</text>
+<text x="938" y="546" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#d3dae6" text-anchor="middle">cooling rate and microstructure</text>
+<text x="938" y="567" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#9fcdf7" text-anchor="middle">Trailing zone: follows behind</text>
+<text x="600" y="626" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#aab4c3" text-anchor="middle">Curved shell (spherical or elliptical): continuous contact between head and workpiece</text>
+</svg>
