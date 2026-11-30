@@ -1,0 +1,31 @@
+name: Research task
+description: Propose or take on a piece of research, analysis or literature review
+title: "[Research]: "
+labels: ["type: research"]
+body:
+  - type: textarea
+    id: question
+    attributes: {label: "Research question", description: "What do we want to find out?"}
+    validations: {required: true}
+  - type: textarea
+    id: context
+    attributes: {label: "Context", description: "Link to README sections, docs or issues this relates to"}
+  - type: textarea
+    id: approach
+    attributes: {label: "Proposed approach", description: "Sources, methods or tools you would use"}
+  - type: textarea
+    id: output
+    attributes: {label: Expected output, description: "e.g. report in docs/, table, script, annotated bibliography"}
+    validations: {required: true}
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [welding, motion, thermal, vacuum, materials, simulation, software, hardware, docs, other]
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Agreement
+      options:
+        - label: I will cite verifiable sources and not claim figures that have not been measured
+          required: true

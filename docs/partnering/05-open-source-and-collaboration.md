@@ -16,4 +16,4 @@
 | **Industry** | Metal AM, wire feedstock, vacuum or thermal hardware, ISAM servicing vehicle operators | An early look at an open process, a route into ISAM, and acknowledgement | Materials and process expertise, hardware loans, in-kind test time | Vacuum-chamber tests; breadboard; later integration [WP §3] |
 | **Community** | Engineers, students, hobbyists, space-sim players [WP §4] | Open files, progress updates, community calls | Contributions, feedback, testing and review | All |
 
-To contribute, see the [contribution guidelines](../../CONTRIBUTION_GUIDELINES.md).
+To contribute, see the [contribution guidelines](../../CONTRIBUTING.md).

@@ -1,0 +1,56 @@
+name: Design proposal
+description: Propose a change to the Stella Forge design, process or architecture
+title: "[Proposal]: "
+labels: ["type: design-proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Design proposals are reviewed by Stella Farnham (Project Lead)
+        and Rick Timmis (design authority) before work starts.
+        Risk 1–3 may be decided by Stella; risk 4–5 must also have Rick's agreement.
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or gap
+      description: Which requirement, risk or roadmap step does this address?
+    validations:
+      required: true
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk rating
+      description: 1 is lowest risk, 5 is highest. Risk 1–3 may be decided by Stella; risk 4–5 must also have Rick's agreement.
+      options:
+        - "1"
+        - "2"
+        - "3"
+        - "4"
+        - "5"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed design
+      description: Sketches, CAD or models welcome. Open formats are preferred (for example FreeCAD or STEP). Tool choice is a community decision.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: textarea
+    id: impact
+    attributes:
+      label: Impact on requirements, models and tests
+  - type: textarea
+    id: validation
+    attributes:
+      label: How would we validate it?

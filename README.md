@@ -9,7 +9,7 @@
   <img alt="Status: concept" src="https://img.shields.io/badge/status-concept-orange.svg">
   <img alt="Technology readiness level 1" src="https://img.shields.io/badge/TRL-1-red.svg">
   <img alt="Open source" src="https://img.shields.io/badge/open-source-brightgreen.svg">
-  <a href="CONTRIBUTION_GUIDELINES.md"><img alt="Contributions welcome" src="https://img.shields.io/badge/contributions-welcome-purple.svg"></a>
+  <a href="CONTRIBUTING.md"><img alt="Contributions welcome" src="https://img.shields.io/badge/contributions-welcome-purple.svg"></a>
 </p>
 
 <p align="center">
@@ -93,7 +93,7 @@ Stella Forge is an open seed, not a finished process. There is room for many kin
 | **An engineer, maker or contributor** | Refine the simulations, improve the documentation, or review the literature. |
 | **Part of a space or simulation community** | Follow progress, give feedback and help spread the word. |
 
-Please start with the **[contribution guidelines](CONTRIBUTION_GUIDELINES.md)**. If you have a larger idea, open a proposal.
+Please start with the **[contribution guidelines](CONTRIBUTING.md)**. If you have a larger idea, open a proposal. [VISION.md](VISION.md) is the long-term, futuristic vision; the near-term programme is the curved-shell work described above.
 
 **Good places to begin**
 
@@ -105,8 +105,8 @@ Please start with the **[contribution guidelines](CONTRIBUTION_GUIDELINES.md)**.
 
 | Path | What is in it |
 | --- | --- |
-| [`VISION.md`](VISION.md) | The long-term vision and mission |
-| [`CONTRIBUTION_GUIDELINES.md`](CONTRIBUTION_GUIDELINES.md) | How to contribute |
+| [`VISION.md`](VISION.md) | The long-term, futuristic vision and mission |
+| [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to contribute |
 | [`ISSUE_PLAN.md`](ISSUE_PLAN.md) | Candidate modelling and infrastructure issues |
 | [`artifacts.sim/`](artifacts.sim/) | Simulation configuration and results script |
 | [`docs/partnering/`](docs/partnering/) | Concept summary, technical differentiation, open source and collaboration, sources |

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the white paper
+    url: https://ricktimmis.com/projects/stella-forge
+    about: The v0.1 concept white paper
+  - name: Contribution guide
+    url: https://github.com/ricktimmis/Stella-Forge/blob/main/CONTRIBUTING.md
+    about: How to get involved
