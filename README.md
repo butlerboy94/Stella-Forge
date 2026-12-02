@@ -109,8 +109,47 @@ Please start with the **[contribution guidelines](CONTRIBUTING.md)**. If you hav
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to contribute |
 | [`ISSUE_PLAN.md`](ISSUE_PLAN.md) | Candidate modelling and infrastructure issues |
 | [`artifacts.sim/`](artifacts.sim/) | Simulation configuration and results script |
+| [`src/stella_forge/`](src/stella_forge/) | Python package for simulation and tooling code |
+| [`tests/`](tests/) | Automated tests, run with pytest |
+| [`pyproject.toml`](pyproject.toml) | Python packaging, dependencies, and lint and test settings |
 | [`docs/partnering/`](docs/partnering/) | Concept summary, technical differentiation, open source and collaboration, sources |
 | [`LICENSE`](LICENSE) | Apache License 2.0 |
+
+## Running locally
+
+The Python code needs **Python 3.11 or newer**. From a fresh clone, create a virtual environment and install the package in editable mode with the development tools:
+
+```bash
+git clone https://github.com/ricktimmis/Stella-Forge.git
+cd Stella-Forge
+python -m venv .venv
+```
+
+Activate the environment:
+
+```bash
+# macOS and Linux
+source .venv/bin/activate
+
+# Windows (PowerShell)
+.venv\Scripts\Activate.ps1
+
+# Windows (Command Prompt)
+.venv\Scripts\activate.bat
+```
+
+Then install, lint and test:
+
+```bash
+python -m pip install --upgrade pip
+pip install -e ".[dev]"
+
+ruff check .            # static analysis
+ruff format --check .   # formatting check (run `ruff format .` to fix)
+pytest                  # run the tests
+```
+
+Lint and formatting settings live in `pyproject.toml`. Please make sure `ruff check`, `ruff format --check` and `pytest` all pass before opening a pull request.
 
 ## The white paper
 
